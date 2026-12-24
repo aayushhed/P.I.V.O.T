@@ -55,6 +55,12 @@ credentials.*
 settings.json
 background.dataurl
 
+# Local databases and backups
+*.db
+*.sqlite
+*.sqlite3
+*.backup
+
 # OS-generated files
 Thumbs.db
 ehthumbs.db
