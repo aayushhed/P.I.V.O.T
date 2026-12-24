@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="normal" data-rounded="false" data-neon-border="false" data-window-shadow="true" data-anim="subtle">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PIVOT</title>
+    <link rel="stylesheet" href="./styles/tokens.css" />
+    <link rel="stylesheet" href="./styles/terminal.css" />
+    <link rel="stylesheet" href="./styles/settings.css" />
+  </head>
+  <body>
+    <div id="bg-layer" class="bg-layer" aria-hidden="true"></div>
+    <div id="ambient-layer" class="ambient-layer" aria-hidden="true"></div>
+
+    <div class="app-shell">
+      <!-- Black Browser-Inspired Top Header -->
+      <header class="app-header">
+        <div class="chrome-nav">
+          <div class="chrome-dots" aria-hidden="true">
+            <span class="chrome-dot"></span>
+            <span class="chrome-dot"></span>
+            <span class="chrome-dot"></span>
+          </div>
+          <button id="nav-back-btn" class="chrome-btn" type="button" title="Back" aria-label="Navigate back">←</button>
+          <button id="nav-fwd-btn" class="chrome-btn" type="button" title="Forward" aria-label="Navigate forward">→</button>
+          <button id="nav-refresh-btn" class="chrome-btn" type="button" title="Refresh greeting" aria-label="Refresh greeting">↻</button>
+        </div>
+
+        <div class="chrome-address" aria-label="PIVOT Identity Bar">
+          <span class="chrome-brand">PIVOT</span>
+          <span class="chrome-divider" aria-hidden="true">//</span>
+          <span id="route-indicator" class="chrome-route">pivot://home</span>
+          <span id="version-label" class="chrome-version">v0.5.0</span>
+        </div>
+
+        <div class="chrome-actions">
+          <button id="theme-toggle-btn" class="chrome-btn chrome-pill-btn" type="button" title="Toggle Normal / Dark Mode" aria-label="Toggle theme">
+            DARK
+          </button>
+          <button id="settings-toggle-btn" class="chrome-btn chrome-pill-btn" type="button" aria-label="Open Settings">
+            CONFIG
+          </button>
+        </div>
+      </header>
+
+      <!-- Body: Left Monochrome Icon Sidebar + Cream/Dark Workspace -->
+      <div class="app-body">
+        <aside id="left-sidebar" class="left-sidebar" aria-label="Primary navigation"></aside>
+
+        <div class="workspace">
+          <!-- Home / Signature Greeting Card -->
+          <section id="signature-card" class="retro-card signature-card" aria-label="PIVOT Identity and Greeting">
+            <div class="card-meta-bar">
+              <span>ID // PERSONAL COMMAND CENTRE</span>
+              <span id="meta-mode-badge">THEME: NORMAL</span>
+            </div>
+            <div class="signature-row">
+              <div id="signature-slot" class="signature-slot"></div>
+              <div class="signature-meta">
+                <span class="meta-line">NODE: LOCAL</span>
+                <span id="shortcut-meta-line" class="meta-line">KEY: CTRL+SHIFT+SPACE</span>
+              </div>
+            </div>
+            <div class="greeting-strip">
+              <p id="salutation-line" class="salutation-line"></p>
+              <h1 id="startup-greeting" class="startup-greeting"></h1>
+            </div>
+          </section>
+
+          <!-- Context Panel for History / Notifications / Planned Sections -->
+          <section id="section-panel" class="retro-card section-panel" hidden aria-live="polite"></section>
+
+          <!-- Terminal Output Card (Home & Commands) -->
+          <section id="terminal-card" class="retro-card terminal-card" aria-label="Command Terminal">
+            <div class="card-meta-bar">
+              <span>TERM // LOCAL SHELL</span>
+              <span id="history-counter" class="history-counter">0 CMD</span>
+            </div>
+
+            <main id="terminal-output" class="terminal-output" aria-live="polite" aria-label="Command output"></main>
+
+            <footer class="terminal-input-area">
+              <form id="command-form" class="command-form" autocomplete="off">
+                <label for="command-input" class="prompt-label">
+                  <span class="prompt-user">PIVOT</span><span class="prompt-sep">@</span><span class="prompt-host">LOCAL</span>
+                  <span class="prompt-arrow">&gt;</span>
+                </label>
+                <input
+                  id="command-input"
+                  class="command-input"
+                  type="text"
+                  placeholder="Enter command (help, greet, settings, status, history, clear)..."
+                  spellcheck="false"
+                  autocapitalize="off"
+                  autocomplete="off"
+                  autofocus
+                />
+              </form>
+              <div class="input-hints">
+                <span><kbd>ENTER</kbd> RUN</span>
+                <span><kbd>ESC</kbd> CLEAR</span>
+                <span><kbd>↑↓</kbd> HISTORY</span>
+                <span id="phase-badge" class="hint-right">PHASE 05 · READY</span>
+              </div>
+            </footer>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>

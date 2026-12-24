@@ -1,0 +1,73 @@
+:root {
+  /* Theme RGB channels (overridden dynamically by themes.js — Normal Mode default) */
+  --bg-root-rgb: 240, 232, 197;
+  --bg-surface-rgb: 230, 221, 183;
+  --bg-elevated-rgb: 245, 238, 212;
+  --bg-user-entry-rgb: 235, 226, 189;
+  --bg-system-entry-rgb: 245, 238, 212;
+
+  /* Transparency controls */
+  --surface-opacity: 1;
+  --surface-elevated-opacity: 1;
+
+  /* Derived surfaces */
+  --bg-root: rgba(var(--bg-root-rgb), var(--surface-opacity));
+  --bg-surface: rgba(var(--bg-surface-rgb), var(--surface-opacity));
+  --bg-elevated: rgba(var(--bg-elevated-rgb), var(--surface-elevated-opacity));
+  --bg-user-entry: rgba(var(--bg-user-entry-rgb), var(--surface-elevated-opacity));
+  --bg-system-entry: rgba(var(--bg-system-entry-rgb), var(--surface-opacity));
+
+  /* Browser-inspired Top Bar */
+  --chrome-bar-bg: #151513;
+  --chrome-bar-border: #2E2C24;
+  --chrome-bar-text: #E9E3CE;
+  --chrome-bar-muted: #9E9780;
+  --chrome-control-bg: #23221D;
+
+  /* Sidebar */
+  --sidebar-bg: #E6DDB7;
+  --sidebar-active-bg: #24231F;
+  --sidebar-active-text: #F0E8C5;
+
+  /* Borders & Ink */
+  --border-subtle: #292820;
+  --border-muted: #9E9576;
+  --border-focus: #24231F;
+
+  /* Typography Ink */
+  --text-primary: #24231F;
+  --text-secondary: #5E5948;
+  --text-muted: #77715C;
+
+  /* Accents */
+  --accent-primary: #A18C61;
+  --accent-secondary: #7A6740;
+  --accent-primary-rgb: 161, 140, 97;
+  --accent-secondary-rgb: 122, 103, 64;
+  --accent-warn: #8C5B19;
+
+  /* Signature Wordmark Tokens */
+  --signature-stroke: #8E784B;
+  --signature-fill: rgba(161, 140, 97, 0.14);
+  --signature-shadow: rgba(41, 40, 32, 0.18);
+
+  /* Scrollbar & Vintage Texture */
+  --scrollbar-thumb: #B8AE8B;
+  --scrollbar-thumb-hover: #8E8566;
+  --paper-rule: rgba(41, 40, 32, 0.045);
+  --card-shadow: 2px 2px 0 rgba(41, 40, 32, 0.16);
+
+  /* Fonts (local system stacks only — zero external requests) */
+  --font-sans: "Cascadia Mono", "Consolas", "Courier New", monospace;
+  --font-mono: "Cascadia Mono", "Consolas", "Courier New", monospace;
+  --font-greeting: "Bahnschrift", "Segoe UI Variable", "Segoe UI", sans-serif;
+  --font-size-base: 13px;
+  --font-weight-base: 400;
+
+  /* Retro Sharp Geometry & Motion */
+  --radius-sm: 1px;
+  --radius-md: 2px;
+  --radius-shell: 0px;
+  --transition-fast: 140ms ease;
+  --transition-theme: 220ms ease;
+}

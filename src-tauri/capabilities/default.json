@@ -1,0 +1,9 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Minimal capability for the PIVOT main window and floating command bar",
+  "windows": ["main", "floating"],
+  "permissions": [
+    "core:default"
+  ]
+}

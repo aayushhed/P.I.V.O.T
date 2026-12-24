@@ -1,0 +1,69 @@
+# Dependencies
+node_modules/
+
+# Rust / Tauri build outputs
+target/
+src-tauri/target/
+src-tauri/gen/schemas/
+dist/
+build/
+out/
+
+# Bundles & compiled binaries
+*.exe
+*.msi
+*.dmg
+*.AppImage
+*.deb
+*.rpm
+
+# Temporary files & caches
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+.cache/
+.vite/
+
+# Debug & runtime logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local secrets, credentials & environment files
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.pfx
+*.p12
+*.kdbx
+secrets.*
+credentials.*
+*api_key*
+*apikey*
+*.secret
+
+# Local runtime app data snapshots
+settings.json
+background.dataurl
+
+# OS-generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+._*
+
+# Editor / IDE local state
+.vscode/
+.idea/
+*.code-workspace

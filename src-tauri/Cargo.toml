@@ -1,0 +1,20 @@
+[package]
+name = "pivot"
+version = "0.5.0"
+description = "PIVOT - Personal Interface for Versatile Operations & Tasks"
+authors = ["Aayushhed"]
+edition = "2021"
+
+[lib]
+name = "pivot_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = [] }
+tauri-plugin-global-shortcut = "2"
+getrandom = "0.4"

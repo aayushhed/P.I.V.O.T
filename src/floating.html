@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="normal" data-rounded="false" data-neon-border="false" data-window-shadow="true" data-anim="subtle">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PIVOT Command Bar</title>
+    <link rel="stylesheet" href="./styles/tokens.css" />
+    <link rel="stylesheet" href="./styles/floating.css" />
+  </head>
+  <body>
+    <div id="floating-root" class="floating-root">
+      <div id="floating-card" class="floating-card" role="dialog" aria-label="PIVOT Floating Command Widget">
+        <!-- Black Retro Header Strip with AAYUSHHED Signature & Status -->
+        <header class="floating-header">
+          <div id="floating-signature-slot" class="floating-signature-slot"></div>
+          <div class="floating-status-group">
+            <span class="floating-status-dot" aria-hidden="true"></span>
+            <span id="floating-status-text" class="floating-status-text">READY</span>
+          </div>
+        </header>
+
+        <!-- Command Input -->
+        <form id="floating-form" class="floating-input-row" autocomplete="off">
+          <span class="floating-prompt" aria-hidden="true">&gt;</span>
+          <input
+            id="floating-input"
+            class="floating-input"
+            type="text"
+            placeholder="ENTER COMMAND..."
+            spellcheck="false"
+            autocapitalize="off"
+            autocomplete="off"
+            autofocus
+          />
+          <span class="floating-esc-tag">ESC</span>
+        </form>
+
+        <!-- Honest Preview Feedback -->
+        <div id="floating-feedback" class="floating-feedback" hidden aria-live="polite"></div>
+
+        <!-- Compact Suggestions Dropdown (visible while typing) -->
+        <ul id="suggestion-list" class="suggestion-list" role="listbox" aria-label="Sample suggestions" hidden></ul>
+
+        <!-- Minimal Shortcut Guide -->
+        <footer class="floating-footer">
+          <span><kbd>↑↓</kbd> NAV</span>
+          <span><kbd>TAB</kbd> FILL</span>
+          <span><kbd>ENTER</kbd> RUN</span>
+          <span><kbd>ESC</kbd> HIDE</span>
+          <span id="floating-hotkey-label" class="floating-hotkey">CTRL+SHIFT+SPACE</span>
+        </footer>
+      </div>
+    </div>
+
+    <script type="module" src="./js/floating.js"></script>
+  </body>
+</html>
